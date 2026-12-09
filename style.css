@@ -88,7 +88,12 @@ h3 { font-size: 1.25rem; letter-spacing: -.025em; }
 .split .intro, .skills { margin: 0; }
 .skills { padding: 0; display: flex; flex-wrap: wrap; gap: .65rem; list-style: none; }
 .skills li { border: 1px solid var(--line); border-radius: 2rem; background: var(--panel); color: var(--muted); padding: .4rem .8rem; }
-.contact { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; padding: clamp(1.5rem, 5vw, 3.5rem); background: linear-gradient(125deg, #211431, var(--panel)); }
+.contact { display: grid; justify-items: start; gap: .85rem; padding: clamp(1.5rem, 5vw, 3.5rem); background: linear-gradient(125deg, #211431, var(--panel)); }
+.contact-message, .copy-status { margin: 0; color: var(--muted); }
+.contact-email { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; min-width: 0; max-width: 100%; }
+.contact .actions { margin-top: .5rem; }
+.copy-email { font-family: inherit; color: inherit; background: transparent; cursor: pointer; }
+.copy-status { min-height: 1.6em; font-size: .9rem; }
 .footer { border-top: 1px solid var(--line); padding-block: 1.5rem; color: var(--muted); font-size: .9rem; }
 @keyframes reveal {
   from { opacity: .35; transform: translateY(14px); }

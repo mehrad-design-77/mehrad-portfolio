@@ -47,3 +47,31 @@ if ('IntersectionObserver' in window) {
 
   document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
 }
+
+const copyEmail = document.querySelector('.copy-email');
+const contactEmail = document.querySelector('.contact-email');
+const copyStatus = document.querySelector('.copy-status');
+
+copyEmail.hidden = false;
+copyEmail.addEventListener('click', async () => {
+  copyStatus.textContent = '';
+  try {
+    await navigator.clipboard.writeText(contactEmail.textContent.trim());
+    copyStatus.textContent = 'Email address copied.';
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(contactEmail);
+    selection.removeAllRanges();
+    selection.addRange(range);
+
+    let copied = false;
+    try {
+      copied = document.execCommand('copy');
+    } catch {
+      // The address stays selected for manual copying.
+    }
+    if (copied) selection.removeAllRanges();
+    copyStatus.textContent = copied ? 'Email address copied.' : 'Email address selected. Copy it manually.';
+  }
+});
