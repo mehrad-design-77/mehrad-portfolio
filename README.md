@@ -2,6 +2,8 @@
 
 A static portfolio for Mehrad, a front-end developer and HTML email designer. Open `index.html` in a browser. The site uses HTML5, CSS3, and vanilla JavaScript and requires no build step or dependencies.
 
+[Visit Mehrad’s portfolio](https://mehrad.alirastudio.nl/).
+
 - `index.html` contains the portfolio content, project links, and contact section.
 - `style.css` controls the responsive layout, artwork, and reduced-motion behavior.
 - `script.js` adds the mobile navigation toggle, scroll reveals, and Copy Email button.
