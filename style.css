@@ -79,7 +79,7 @@ h3 { font-size: 1.25rem; letter-spacing: -.025em; }
   }
   .card:hover .cover img { transform: scale(1.035); }
 }
-.nexora { padding: clamp(.55rem, 2vw, 1rem); background: radial-gradient(ellipse, #312047, #171121 75%); }
+.site-preview { padding: clamp(.55rem, 2vw, 1rem); background: radial-gradient(ellipse, #312047, #171121 75%); }
 .noir { padding: .5rem; background: radial-gradient(ellipse, #39263b, #171121 75%); }
 .card-body, .service { padding: clamp(1.1rem, 3vw, 1.65rem); }
 .card-body p, .service p { color: var(--muted); margin: .55rem 0 1.1rem; }
@@ -88,6 +88,8 @@ h3 { font-size: 1.25rem; letter-spacing: -.025em; }
 .split .intro, .skills { margin: 0; }
 .skills { padding: 0; display: flex; flex-wrap: wrap; gap: .65rem; list-style: none; }
 .skills li { border: 1px solid var(--line); border-radius: 2rem; background: var(--panel); color: var(--muted); padding: .4rem .8rem; }
+.project-tags { gap: .4rem; margin-bottom: 1.1rem; font-size: .8rem; }
+.project-tags li { padding: .2rem .65rem; }
 .contact { display: grid; justify-items: start; gap: .85rem; padding: clamp(1.5rem, 5vw, 3.5rem); background: linear-gradient(125deg, #211431, var(--panel)); }
 .contact-message, .copy-status { margin: 0; color: var(--muted); }
 .contact-email { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; min-width: 0; max-width: 100%; }
