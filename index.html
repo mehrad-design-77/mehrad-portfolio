@@ -3,9 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mehrad's front-end development and HTML email design portfolio.">
-  <title>Mehrad | Front-End Developer &amp; HTML Email Designer</title>
+  <title>HTML Email Designer &amp; Front-End Developer | Mehrad</title>
+  <meta name="description" content="Explore Mehrad’s responsive HTML email templates for SaaS onboarding and e-commerce campaigns, plus front-end work on landing pages and storefronts.">
   <link rel="canonical" href="https://mehrad.alirastudio.nl/">
+  <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mehrad.alirastudio.nl/">
+  <meta property="og:title" content="HTML Email Designer &amp; Front-End Developer | Mehrad">
+  <meta property="og:description" content="Explore Mehrad’s responsive HTML email templates for SaaS onboarding and e-commerce campaigns, plus front-end work on landing pages and storefronts.">
+  <meta property="og:image" content="https://mehrad.alirastudio.nl/assets/velune-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1680">
+  <meta property="og:image:height" content="912">
+  <meta property="og:image:alt" content="VELUNE skincare email campaign concept, with a serum, cleanser, and moisturizer on terracotta plinths.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTML Email Designer &amp; Front-End Developer | Mehrad">
+  <meta name="twitter:description" content="Explore Mehrad’s responsive HTML email templates for SaaS onboarding and e-commerce campaigns, plus front-end work on landing pages and storefronts.">
+  <meta name="twitter:image" content="https://mehrad.alirastudio.nl/assets/velune-preview.png">
+  <meta name="twitter:image:alt" content="VELUNE skincare email campaign concept, with a serum, cleanser, and moisturizer on terracotta plinths.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://mehrad.alirastudio.nl/#mehrad",
+        "name": "Mehrad",
+        "url": "https://mehrad.alirastudio.nl/",
+        "jobTitle": ["HTML Email Designer", "Front-End Developer"],
+        "knowsAbout": [
+          "Responsive HTML email development",
+          "Email marketing template design",
+          "Responsive web design",
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Web accessibility"
+        ],
+        "sameAs": ["https://github.com/mehrad-design-77"],
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Alira Digital Studio",
+          "url": "https://alirastudio.nl/"
+        },
+        "description": "Mehrad collaborates with Alira Digital Studio on email design and web development projects."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mehrad.alirastudio.nl/#website",
+        "url": "https://mehrad.alirastudio.nl/",
+        "name": "Mehrad",
+        "inLanguage": "en",
+        "author": { "@id": "https://mehrad.alirastudio.nl/#mehrad" }
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -35,9 +88,14 @@
       <h2 id="work-title">Selected Work</h2>
       <div class="projects">
         <article class="card reveal">
-          <div class="cover site-preview">
+          <picture class="cover site-preview">
+            <source type="image/webp"
+              srcset="assets/orbit-preview-360.webp 360w,
+                      assets/orbit-preview-720.webp 720w,
+                      assets/orbit-preview-1680.webp 1680w"
+              sizes="auto, (max-width: 540px) calc(100vw - 3rem), (max-width: 1167px) calc(50vw - 3rem), 518px">
             <img src="assets/orbit-preview.png" alt="ORBIT campaign homepage with a project dashboard beside the headline “Work in your orbit.”" width="1680" height="1079" loading="lazy" decoding="async">
-          </div>
+          </picture>
           <div class="card-body">
             <h3>ORBIT — SaaS Lifecycle Email Campaign</h3>
             <p>A portfolio concept for a fictional productivity app. Five emails guide users from signup through onboarding, feature discovery, trial reminders, and re-engagement.</p>
@@ -46,9 +104,15 @@
           </div>
         </article>
         <article class="card reveal">
-          <div class="cover site-preview">
+          <picture class="cover site-preview">
+            <source type="image/webp"
+              srcset="assets/velune-preview-360.webp 360w,
+                      assets/velune-preview-720.webp 720w,
+                      assets/velune-preview-1080.webp 1080w,
+                      assets/velune-preview-1680.webp 1680w"
+              sizes="auto, (max-width: 540px) calc(100vw - 3rem), (max-width: 1167px) calc(50vw - 3rem), 518px">
             <img src="assets/velune-preview.png" alt="VELUNE campaign homepage showing a skincare collection on terracotta plinths" width="1680" height="912" loading="lazy" decoding="async">
-          </div>
+          </picture>
           <div class="card-body">
             <h3>VELUNE — Email Campaign</h3>
             <p>A portfolio concept for a fictional skincare brand. Welcome, cart reminder, and aftercare emails sit alongside a collection launch and a seasonal offer.</p>
@@ -57,9 +121,13 @@
           </div>
         </article>
         <article class="card reveal">
-          <div class="cover noir">
+          <picture class="cover noir">
+            <source type="image/webp"
+              srcset="assets/noir-preview-192.webp 1x,
+                      assets/noir-preview-384.webp 2x,
+                      assets/noir-preview-599.webp 3x">
             <img src="assets/noir-preview.png" alt="NOIR PARFUMS email featuring a black perfume bottle with gold highlights" width="599" height="943" loading="lazy" decoding="async">
-          </div>
+          </picture>
           <div class="card-body">
             <h3>NOIR PARFUMS</h3><p>Luxury responsive HTML email</p>
             <ul class="skills project-tags" aria-label="NOIR PARFUMS technologies"><li>HTML email</li><li>Inline CSS</li></ul>
@@ -67,9 +135,15 @@
           </div>
         </article>
         <article class="card reveal">
-          <div class="cover site-preview">
+          <picture class="cover site-preview">
+            <source type="image/webp"
+              srcset="assets/nexora-preview-360.webp 360w,
+                      assets/nexora-preview-720.webp 720w,
+                      assets/nexora-preview-1080.webp 1080w,
+                      assets/nexora-preview-1902.webp 1902w"
+              sizes="auto, (max-width: 540px) calc(100vw - 3rem), (max-width: 1167px) calc(50vw - 3rem), 518px">
             <img src="assets/nexora-preview.png" alt="Desktop preview of the NEXORA electronics storefront" width="1902" height="844" loading="lazy" decoding="async">
-          </div>
+          </picture>
           <div class="card-body">
             <h3>NEXORA Store</h3><p>Electronics e-commerce website</p>
             <ul class="skills project-tags" aria-label="NEXORA technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>

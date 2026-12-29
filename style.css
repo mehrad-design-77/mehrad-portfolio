@@ -57,11 +57,14 @@ h3 { font-size: 1.25rem; letter-spacing: -.025em; }
   display: grid;
   place-items: center;
   aspect-ratio: 1.85;
+  min-width: 0;
   min-height: 12rem;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   overflow: hidden;
   text-align: center;
 }
+/* Keep source candidates out of the preview grid. */
+.cover source { display: none; }
 .cover img {
   display: block;
   width: 100%;

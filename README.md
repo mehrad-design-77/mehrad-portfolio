@@ -17,7 +17,7 @@ A static portfolio for Mehrad, a front-end developer and HTML email designer. Op
 | NOIR PARFUMS | Responsive fragrance email. | [Live Demo](https://mehrad-design-77.github.io/noir-email/) · [Source Code](https://github.com/mehrad-design-77/noir-email) |
 | NEXORA Store | Electronics storefront. | [Live Demo](https://mehrad-design-77.github.io/nexora-store/) · [Source Code](https://github.com/mehrad-design-77/nexora-store) |
 
-ORBIT and VELUNE are independent portfolio concepts. Both demos include desktop and mobile previews of the email templates. Their cards use browser screenshots of the deployed homepages saved as `assets/orbit-preview.png` and `assets/velune-preview.png`. All four cards load local PNGs and open their demo and source links in the same tab.
+ORBIT and VELUNE are independent portfolio concepts. Both demos include desktop and mobile previews of the email templates. Their cards use browser screenshots of the deployed homepages saved as `assets/orbit-preview.png` and `assets/velune-preview.png`. All four cards serve responsive WebP previews with the original PNGs as fallbacks. Demo and source links open in the same tab.
 
 ## Contact
 
